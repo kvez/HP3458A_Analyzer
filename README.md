@@ -1,6 +1,8 @@
 # HP3458A_Analyzer – HP 3458A zajspektrum elemző
 
-HP 3458A mérési CSV fájlok zajspektrum elemző programja. Az HP3458A_NPLC_Logger és KS34465_Converter által generált CSV fájlokat dolgozza fel.
+HP 3458A mérési CSV fájlok zajspektrum elemző programja.
+
+![Analyzer kimenet](noise_analysis_Short_1N.png) Az HP3458A_NPLC_Logger és KS34465_Converter által generált CSV fájlokat dolgozza fel.
 
 ## Elemzések
 
